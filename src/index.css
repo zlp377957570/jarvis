@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-jarvis-cyan: #00FFFF;
+  --color-jarvis-dark: #001a1a;
+  
+  --font-mono: 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', "Liberation Mono", "Courier New", 'monospace';
+  
+  --animate-pulse-fast: pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-spin-slow: spin 10s linear infinite;
+}
+
+  body {
+  margin: 0;
+  background-color: #000;
+  color: #00FFFF;
+  overflow: hidden;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 10px #00FFFF, 0 0 20px #00FFFF;
+  }
+  .box-shadow-glow {
+    box-shadow: 0 0 10px #00FFFF, inset 0 0 20px rgba(0, 255, 255, 0.2);
+  }
+}
